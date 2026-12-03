@@ -1,0 +1,8 @@
+# ChunkClaimTR Ayarlari
+max-claims-per-player: 10
+free-claims: 3
+
+# 3. claimden sonraki claimlerin fiyati (item: NONE yapilirsa ucretsiz olur)
+claim-price:
+  material: DIAMOND
+  amount: 5

@@ -1,0 +1,25 @@
+name: ChunkClaimTR
+version: 1.0.0
+main: tr.chunkclaim.ChunkClaimPlugin
+api-version: '1.21'
+description: 16x16 Turkce Chunk Claim ve Item Pazari Eklentisi
+commands:
+  claim:
+    description: Bulundugun 16x16 chunku sahiplenir veya ayar/trusted yonetir
+    usage: /claim [settings | set trusted <oyuncu> | untrust <oyuncu> | al]
+  unclaim:
+    description: Bulundugun chunkun claimini kaldirir
+    usage: /unclaim
+  claimsat:
+    description: Bulundugun chunku belirledigin item ve miktara satisa cikarir
+    usage: /claimsat <item> <miktar> | /claimsat iptal
+  claimal:
+    description: Satilik olan chunku satin alir
+    usage: /claimal
+  set:
+    description: Admin claim limit ve fiyat ayar komutlari
+    usage: /set claim <limit|price> ...
+permissions:
+  chunkclaimtr.admin:
+    description: Admin claim limit ve fiyat ayar izni
+    default: op
